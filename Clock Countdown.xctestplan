@@ -1,0 +1,38 @@
+{
+  "configurations" : [
+    {
+      "id" : "EAEC4158-7D0C-4EC7-81C6-2B8243000EC5",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "performanceAntipatternCheckerEnabled" : true,
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:Clock Countdown.xcodeproj",
+      "identifier" : "514ABA292F82A4B20015186C",
+      "name" : "Clock Countdown"
+    }
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:Clock Countdown.xcodeproj",
+        "identifier" : "514ABA3A2F82A4B30015186C",
+        "name" : "Clock CountdownTests"
+      }
+    },
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:Clock Countdown.xcodeproj",
+        "identifier" : "514ABA442F82A4B30015186C",
+        "name" : "Clock CountdownUITests"
+      }
+    }
+  ],
+  "version" : 1
+}
